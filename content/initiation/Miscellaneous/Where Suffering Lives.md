@@ -1,0 +1,1 @@
+Suffering lives between truth and denial.

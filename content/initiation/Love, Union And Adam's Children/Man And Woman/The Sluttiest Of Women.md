@@ -1,0 +1,13 @@
+Why are the sluttiest women usually from gene pools that also have the most objective markers for physical attraction?
+
+Contrary to popular interpretation, looking extremely desirable is not an effective self-defense mechanism at all - it is a double-edged sword...
+
+Being physically attractive, on an evolutionary level - is the same as inciting sexual deviance and potentially even violence from desperate men.
+
+The trick here is to understand the function of this on a macro-scale societal level - these women are not looking to attract...
+
+Or, I should say, they are not looking to attract men from WITHIN their societal circle, as men from their native gene pool are deemed weak, overly agreeable and paraded as pushovers - inciting within them the necessary aggression to strengthen and sustain masculine expression...
+
+You read that right indeed - women who aggressively provoke sexual attention from non-native (external) societies are basically attempting to incite masculine behaviour from what they feel are emasculated native men. They are, quite literally, telling you to stop being a pussy...
+
+I feel that it serves any man (and men in general, especially in the far west) to try to understand why their women, on a genetic and generational layer, should need to resort to such behavioural primality so that you can finally grow a pair and become a self-respecting man.

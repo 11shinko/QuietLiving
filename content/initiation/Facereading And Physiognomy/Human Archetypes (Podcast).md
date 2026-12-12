@@ -1,0 +1,7 @@
+Human archetypes and behavioral templates, common versus rare archetypes, hybridized archetypes, temperament and deterministic behavior, physiognomy and physiology, energetic archetypes, instinct and impulse, predictability of human behavior, desires and predispositions, environmental stimulants, environment summoning behavioral programs, cultural programming, projected behaviors, mimicry and mannerisms, input and output, emotional vulnerability, the emotional body, levels of consciousness and awareness, highly conscious people being harder to read, the light of awareness, summoning words and conjuring awareness, evocative questions, projecting positivity, beauty, agency and choice, shadow programming and trauma, repeated behavioral patterns, spiritual evolution through becoming aware of unconscious programming, the material realm as an input-output system, and the mirror world reflecting hidden patterns back to the individual.
+
+<iframe src="https://archive.org/embed/human-archetypes-predicting-behavior-summoning-awareness." width="500" height="30" frameborder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen></iframe>
+
+Human Archetypes, Predicting Behavior, Summoning Awareness.
+
+![[Pasted image 20260427225504.png]]

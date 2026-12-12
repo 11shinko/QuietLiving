@@ -1,0 +1,1 @@
+How do I explain to someone that a world of infinite bliss and wonder awaits them if they just purify themselves and make their mind a place of beauty in order to open an interdimensional quantum portal into higher existence which is secretly a set of future timelines unfolding in parallel to this one and can be accessed for inspiration, information and energy at will.

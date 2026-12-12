@@ -1,0 +1,6 @@
+Judgment and discernment, choosing who you associate with, fate and predetermined relationships, freedom of association, the art of quiet living, strategic avoidance, educated assumptions, intuition and reading signs, physiognomy, mannerisms and expressions, archetype and phenotype, temperament and physical features, behavioral prediction, selectivity in relationships, compatibility and clashing temperaments, materialism, sexuality and sexual temperament, empathy and the feminine, manipulation and attention-seeking, hygiene and awareness, loyalty and disloyalty, intellectual temperament, obsessive personalities, spiritual awakening and spiritual ego, quantum shifts and timelines, prayer and consciousness, and being “positively selective” about who you allow into your life.
+<iframe src="https://archive.org/embed/people-to-avoid" width="500" height="30" frameborder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen></iframe>
+
+People To Avoid
+
+![[Pasted image 20260517005510.png]]

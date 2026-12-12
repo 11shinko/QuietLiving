@@ -1,0 +1,1 @@
+A man knows he's grown old only when he starts missing his enemies.

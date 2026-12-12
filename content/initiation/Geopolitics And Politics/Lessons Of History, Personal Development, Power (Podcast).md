@@ -1,0 +1,5 @@
+History and the lessons of history, personal development, self-identity, power and the power vacuum, survival, geography and environment, tribal confederacies, trade and maritime power, colonization, ruling classes and elites, resources and bargaining chips, the balance of power, underground systems, agencies and lobbyists, the power struggle, cultural identity, personal liberation, maneuvering within the system, intelligence and wisdom, information as power, conscience, spirituality, compassion and empathy, hidden information, lower planes, higher wisdom, and the “society of God.” 
+
+<iframe src="https://archive.org/embed/lessons-of-history-personal-development-power" width="500" height="30" frameborder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen></iframe>
+
+![[Pasted image 20260510233633.png]]

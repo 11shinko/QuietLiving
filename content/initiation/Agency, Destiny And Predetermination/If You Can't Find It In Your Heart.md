@@ -1,0 +1,1 @@
+If you can't find it in your heart, then it's not worth finding.

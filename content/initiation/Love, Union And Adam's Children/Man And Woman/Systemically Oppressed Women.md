@@ -1,0 +1,1 @@
+When women say they are "systematically oppressed", they mean that only in comparison to the 0.1% of men, whose success they are trying to simulate to get on equal or closer terms, and who are the only men that even exist in their materialist, survival-oriented world views.

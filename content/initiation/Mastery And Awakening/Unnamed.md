@@ -1,0 +1,5 @@
+One divine source (creation)
+Twin polarities of expression (gender)
+Triad of divinity (spirit, body, mind)
+Four temperaments (elements)
+Twelve archetypal forms (zodiac)

@@ -1,0 +1,1 @@
+Seek God not in principalities or religions but within the seeker himself.

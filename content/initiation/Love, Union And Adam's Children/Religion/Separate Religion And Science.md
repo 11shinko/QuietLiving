@@ -1,0 +1,1 @@
+They like to keep religion and science separated and present them as opposites to one another. Why? because the moment the intelligent thinker studies both disciplines with an open mind is the moment his understanding of the world multiplies.

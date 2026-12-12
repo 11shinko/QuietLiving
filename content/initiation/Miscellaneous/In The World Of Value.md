@@ -1,0 +1,1 @@
+In the world of value, you can either make yourself scarce (young man's game) or genuinely useful.
